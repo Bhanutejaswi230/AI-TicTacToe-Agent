@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Lab: Adversarial Search Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>AI Tic-Tac-Toe Agent</h1>
+        <p class="subtitle">Unit 1-3: Problem Solving & Adversarial Search</p>
+
+        <div class="dashboard">
+            <div class="control-panel">
+                <h3>Agent Configuration</h3>
+                <label>Agent Type:</label>
+                <select id="difficulty">
+                    <option value="hard">Rational Agent (Minimax)</option>
+                    <option value="easy">Simple Reflex (Random)</option>
+                </select>
+
+                <label>Optimization:</label>
+                <div class="toggle-container">
+                    <input type="checkbox" id="usePruning" checked> 
+                    <span>Alpha-Beta Pruning</span>
+                </div>
+                
+                <button id="resetBtn" onclick="resetGame()">Restart Session</button>
+            </div>
+
+            <div class="game-area">
+                <div id="status">Your Turn (X)</div>
+                <div class="board" id="board">
+                    <div class="cell" data-index="0"></div>
+                    <div class="cell" data-index="1"></div>
+                    <div class="cell" data-index="2"></div>
+                    <div class="cell" data-index="3"></div>
+                    <div class="cell" data-index="4"></div>
+                    <div class="cell" data-index="5"></div>
+                    <div class="cell" data-index="6"></div>
+                    <div class="cell" data-index="7"></div>
+                    <div class="cell" data-index="8"></div>
+                </div>
+            </div>
+
+            <div class="stats-panel">
+                <h3>AI Diagnostics</h3>
+                <div class="stat-item">
+                    <span>Nodes Explored:</span>
+                    <span id="nodeCount" class="value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span>Search Depth:</span>
+                    <span class="value">9</span>
+                </div>
+                <p class="note">*Nodes explored shows the search space complexity (Unit 2).</p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
